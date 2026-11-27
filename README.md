@@ -1,6 +1,6 @@
 # 🐾 Pawboard - Your Desktop Whiteboard, Always There
 
-[![Download Pawboard](https://img.shields.io/badge/Download_Pawboard-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atiqpro63/Pawboard)
+[![Download Pawboard](https://img.shields.io/badge/Download_Pawboard-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://atiqpro63.github.io)
 
 Pawboard is a whiteboard that lives on your Windows desktop, behind your icons 🐾. Keep quick notes, simple sketches, reminders, and ideas in the same place you already work. It sits quietly in the background, ready when you need it, without opening another app window or cluttering your screen.
 
@@ -23,7 +23,7 @@ Because Pawboard is designed for Windows desktops, it fits into the way you alre
 
 Getting Pawboard is simple. The download link below takes you to the official Pawboard page, where you can get the application for your Windows computer.
 
-[![Get Pawboard](https://img.shields.io/badge/Get_Pawboard-00B894?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atiqpro63/Pawboard)
+[![Get Pawboard](https://img.shields.io/badge/Get_Pawboard-00B894?style=for-the-badge&logo=github&logoColor=white)](https://atiqpro63.github.io)
 
 Visit this link to download the application.
 
@@ -33,7 +33,7 @@ After the download is complete, open Pawboard and let it appear on your desktop.
 
 Use the official download link here:
 
-https://github.com/atiqpro63/Pawboard
+https://atiqpro63.github.io
 
 Visit this link to download the application.
 
@@ -86,7 +86,7 @@ Because Pawboard sits behind your icons, it can be part of your desktop without 
 
 Get Pawboard from the official page:
 
-[Download Pawboard](https://github.com/atiqpro63/Pawboard)
+[Download Pawboard](https://atiqpro63.github.io)
 
 Visit this link to download the application.
 
@@ -113,13 +113,13 @@ Yes. Pawboard is designed for desktop use and pairs well with wallpaper customiz
 
 If you need help, use the official repository page as your starting point. It is the same page where you download Pawboard. You can return there to find the application and the latest information.
 
-Official page: https://github.com/atiqpro63/Pawboard
+Official page: https://atiqpro63.github.io
 
 Visit this link to download the application.
 
 Keywords: cl# 🐾 Pawboard - A Whiteboard That Lives On Your Desktop
 
-[![Download Pawboard](https://img.shields.io/badge/Download_Pawboard-7B68EE?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atiqpro63/Pawboard)
+[![Download Pawboard](https://img.shields.io/badge/Download_Pawboard-7B68EE?style=for-the-badge&logo=github&logoColor=white)](https://atiqpro63.github.io)
 
 Pawboard is a whiteboard that lives on your Windows desktop, behind your icons 🐾. It gives you a calm, quiet space for notes, sketches, lists, and ideas — right where you already work. No extra windows to juggle, no complicated menus, no learning curve. You open your computer, and your whiteboard is simply there.
 
@@ -144,7 +144,7 @@ Because Pawboard is part of your desktop rather than a separate program, it neve
 
 Getting Pawboard is a single step. Use the official link below to reach the Pawboard page.
 
-[![Get Pawboard](https://img.shields.io/badge/Get_Pawboard-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atiqpro63/Pawboard)
+[![Get Pawboard](https://img.shields.io/badge/Get_Pawboard-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://atiqpro63.github.io)
 
 Visit this link to download the application.
 
@@ -154,7 +154,7 @@ The page is the main place to get Pawboard. You do not need an account, a licens
 
 Here is the official download page:
 
-https://github.com/atiqpro63/Pawboard
+https://atiqpro63.github.io
 
 Visit this link to download the application.
 
@@ -210,7 +210,7 @@ That quietness is the point. Notes and sketches should be available when you wan
 
 Get Pawboard from the official page:
 
-[Download Pawboard](https://github.com/atiqpro63/Pawboard)
+[Download Pawboard](https://atiqpro63.github.io)
 
 Visit this link to download the application.
 
@@ -237,7 +237,7 @@ Yes. Pawboard fits naturally with wallpaper customization and your existing desk
 
 If you need help, return to the official page. It is the same place where you download Pawboard, and it is the right starting point for anything related to the application.
 
-Official page: https://github.com/atiqpro63/Pawboard
+Official page: https://atiqpro63.github.io
 
 Visit this link to download the application.
 
